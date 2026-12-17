@@ -1,6 +1,9 @@
 # Open AD Kit Documentation
 
-!!! note "The latest version is 2.0, but it has not been officially released yet."
+!!! warning "This documentation is archived and no longer maintained"
+
+    Open AD Kit development has moved to [autowarefoundation/openadkit](https://github.com/autowarefoundation/openadkit).
+    For current documentation, see the [new Open AD Kit documentation](https://autowarefoundation.github.io/openadkit/).
 
 ## About Open AD Kit
 
